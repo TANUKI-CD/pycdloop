@@ -11,8 +11,8 @@ abstract: >-
 authors:
   - family-names: Lemley
     given-names: Harrison
-version: 0.1.1
-date-released: 2026-11-22
+version: 1.0.0
+date-released: 2026-12-01
 license: MIT
 repository-code: "https://git.tanuki-cd.com/algebraity/pycdloop"
 keywords:
@@ -30,3 +30,7 @@ preferred-citation:
     - family-names: Lemley
       given-names: Harrison
   year: 2026
+  url: "https://arxiv.org/abs/2611.39853"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.39853"

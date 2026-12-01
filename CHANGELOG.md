@@ -5,6 +5,14 @@ All notable changes to pycdloop are recorded in this file. The project follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The version is
 defined in `src/pycdloop/_version.py`.
 
+## [1.0.0] - 2026-12-01
+
+### Changed
+
+- Cited the accompanying paper, [*Quasilinear multiplication in
+  Cayley-Dickson loop algebras*](https://arxiv.org/abs/2611.39853), in the
+  README, `docs/mathematics.md`, and `CITATION.cff`.
+
 ## [0.1.1] - 2026-11-22
 
 ### Changed

@@ -129,7 +129,7 @@ workflow builds the wheels for every supported platform with cibuildwheel,
 whose configuration is in `pyproject.toml`.
 
 To publish a release, tag its commit with `v` and the version, such as
-`v0.1.0`, and push the tag to the canonical repository. On the GitHub
+`v1.0.0`, and push the tag to the canonical repository. On the GitHub
 mirror, the tag starts the release workflow, which checks that the tag names
 the packaged version and publishes the source distribution and the wheels
 to PyPI through trusted publishing. A manual run of the workflow publishes

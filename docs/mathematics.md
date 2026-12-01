@@ -4,9 +4,9 @@ This page fixes the conventions in which pycdloop represents Cayley-Dickson
 loops, their central products, and their loop algebras, and it explains how
 products in these loop algebras are computed and what they cost. The
 decomposition of the loop algebras, the split algorithm, and the schedule for
-central products are those of the forthcoming paper *Quasilinear multiplication
-in Cayley-Dickson loop algebras* (H. Lemley), while the Cayley-Dickson
-arithmetic underneath is that of
+central products are those of the paper [*Quasilinear multiplication in
+Cayley-Dickson loop algebras*](https://arxiv.org/abs/2611.39853) (H. Lemley),
+while the Cayley-Dickson arithmetic underneath is that of
 [fastCD](https://git.tanuki-cd.com/algebraity/fastCD), whose
 [conventions](https://git.tanuki-cd.com/algebraity/fastCD/src/branch/main/docs/mathematics.md)
 this page follows. The speed of the algorithms is reported in the
